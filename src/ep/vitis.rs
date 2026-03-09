@@ -38,7 +38,7 @@ impl ExecutionProvider for Vitis {
 
 	#[allow(unused, unreachable_code)]
 	fn register(&self, session_builder: &mut SessionBuilder) -> Result<(), RegisterError> {
-		#[cfg(any(feature = "load-dynamic", feature = "vitis"))]
+		#[cfg(feature = "vitis")]
 		{
 			use crate::{AsPointer, ortsys};
 
